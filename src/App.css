@@ -1,0 +1,120 @@
+.container{
+  width: 380px;
+  margin: auto;
+  padding: 20px;
+  background-color: green;
+  color: white;
+  display: flex;
+   flex-direction: column;  
+  justify-content: center;
+  text-align: center;
+  margin-top: 44px;
+  
+}
+
+h1{
+  color: blue;
+   font-weight: bold;  
+  text-align: center; 
+  font-size: 45px;
+  text-shadow: 2px 2px 5px black;
+}
+
+.taskInput{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container button{
+  width: 70px;
+  height: 44px;
+  border: none;
+  background-color: rgb(228, 13, 13);
+  color: white;
+  font-size: 20px;
+  margin-left: 18px;
+  border-radius: 3px;
+  cursor: pointer;
+
+}
+ .taskData{
+  display: flex;
+  justify-content: space-between;
+  margin-left: 8px;
+  align-items: center;
+ }
+
+ .container input{
+  border: none;
+  font-size: 22px;
+  border-radius: 2px;
+ }
+
+.taskData p {
+  margin: 0;
+  font-size: 23px;
+margin-left: 8px;
+}
+
+ 
+.taskData #deleteIcon{
+  position: relative;
+  left:-9%;
+  top: 0px;
+  cursor: pointer;
+  font-size: 21px;
+  color: white;
+
+}   
+
+
+.taskActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.taskActions button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.taskData {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 8px;
+} 
+ 
+
+.taskActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.editButton {
+  width: 70px;
+  height: 44px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 16px;
+    margin-left: 6px;
+    
+}
+
+
+#deleteIcon {
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+}
+
+
+
